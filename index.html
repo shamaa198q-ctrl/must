@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hacked Page</title>
+  <style>
+    body {
+      background-color: black;
+      color: red;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: monospace;
+      text-align: center;
+    }
+    .content p {
+      font-size: 24px;
+      line-height: 1.5;
+      margin: 10px 0;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+    .highlight {
+      color: #ff0000;
+      font-weight: bold;
+      animation: flicker 1.5s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 5px red, 0 0 10px red; }
+      to { text-shadow: 0 0 20px #ff3333, 0 0 30px #ff0000; }
+    }
+    @keyframes flicker {
+      0% { opacity: 1; }
+      50% { opacity: 0.3; }
+      100% { opacity: 1; }
+    }
+    img {
+      max-width: 400px;
+      height: auto;
+      margin-bottom: 20px;
+      border: 3px solid red;
+      box-shadow: 0 0 25px red;
+    }
+  </style>
+</head>
+<body>
+  <img src="https://cdn.discordapp.com/attachments/1401311308351017010/1407761574449647750/image.png?ex=68a747a2&is=68a5f622&hm=2578873ed5e7d48e7426910202f72e74adeffde54625fbfe81e812c5f1f82b05&" alt="Profile">
+  <div class="content">
+    <p class="highlight">discord.gg/vvx</p>
+    <p>hack by ! múst | discord user úst : 3h3</p>
+  </div>
+</body>
+</html>
